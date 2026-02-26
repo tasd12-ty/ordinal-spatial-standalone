@@ -63,10 +63,18 @@ ORDINAL-SPATIAL 是一个通过序关系约束评估视觉-语言模型（VLM）
 ### 1. 安装
 
 ```bash
-cd ordinal_spatial
-pip install -r requirements.txt
+# 在仓库根目录执行
+# 可选：pip install -r ordinal_spatial/requirements.txt
 pip install -e .
 ```
+
+### 1.1 VLM 批量抽取的数据入口
+
+`extract_vlm_single.py` / `extract_vlm_multi.py` 支持自动回退：
+- 优先读取 `benchmark_dir/splits/<split>.json`
+- 若不存在，自动读取 `benchmark_dir/index.json`
+
+因此直接用仓库内 `data` 目录即可，不需要手工生成 `splits/test_iid.json`。
 
 ### 2. 生成测试数据
 

@@ -21,12 +21,18 @@ ORDINAL-SPATIAL 通过以下方式评估 VLM 的空间推理能力：
 ## 安装
 
 ```bash
-# 安装依赖
-pip install -r requirements.txt
-
-# 安装包
+# 在仓库根目录执行
+# 可选：pip install -r ordinal_spatial/requirements.txt
 pip install -e .
 ```
+
+### VLM 批量抽取数据入口
+
+`extract_vlm_single.py` / `extract_vlm_multi.py` 会按以下顺序读取场景列表：
+1. `benchmark_dir/splits/<split>.json`
+2. 若不存在，自动回退 `benchmark_dir/index.json`
+
+因此你可以直接对仓库自带 `data` 目录运行，无需手工转换 split 文件。
 
 ## 快速开始
 

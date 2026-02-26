@@ -58,6 +58,48 @@ def load_completed(output_file: Path) -> set:
     return set()
 
 
+def load_split_data(benchmark_dir: Path, split: str) -> tuple[list, Path]:
+  """
+  加载 split 数据。
+
+  优先读取:
+    benchmark_dir/splits/<split>.json
+  若不存在则回退:
+    benchmark_dir/index.json（自动映射字段）
+  """
+  split_file = benchmark_dir / "splits" / f"{split}.json"
+  if split_file.exists():
+    with open(split_file) as f:
+      data = json.load(f)
+    if not isinstance(data, list):
+      raise ValueError(f"Invalid split format: {split_file}")
+    return data, split_file
+
+  index_file = benchmark_dir / "index.json"
+  if index_file.exists():
+    with open(index_file) as f:
+      index_data = json.load(f)
+    if not isinstance(index_data, list):
+      raise ValueError(f"Invalid index format: {index_file}")
+
+    mapped = []
+    for i, item in enumerate(index_data):
+      if not isinstance(item, dict):
+        continue
+      mapped.append({
+        "scene_id": item.get("scene_id", f"scene_{i}"),
+        "single_view_image": item.get("single_view_image", item.get("single_view", "")),
+        "multi_view_images": item.get("multi_view_images", item.get("multi_view", [])),
+        "metadata_path": item.get("metadata_path", item.get("metadata", "")),
+      })
+    return mapped, index_file
+
+  raise FileNotFoundError(
+    f"Neither split nor index found under {benchmark_dir} "
+    f"(expected {split_file} or {index_file})"
+  )
+
+
 def main():
   parser = argparse.ArgumentParser(
     description="VLM multi-view constraint extraction (Task-2)",
@@ -154,19 +196,18 @@ def main():
   output_dir = Path(args.output_dir)
   output_dir.mkdir(parents=True, exist_ok=True)
 
-  # 加载 split
-  split_file = benchmark_dir / "splits" / f"{args.split}.json"
-  if not split_file.exists():
-    logger.error(f"Split file not found: {split_file}")
+  # 加载 split（支持从 index.json 自动回退）
+  try:
+    split_data, split_source = load_split_data(benchmark_dir, args.split)
+  except Exception as e:
+    logger.error(f"Failed to load split data: {e}")
     return 1
-
-  with open(split_file) as f:
-    split_data = json.load(f)
 
   if args.max_scenes:
     split_data = split_data[:args.max_scenes]
 
   logger.info(f"Split '{args.split}': {len(split_data)} scenes")
+  logger.info(f"Split source: {split_source}")
   logger.info(f"Model: {args.model}")
 
   # 断点续传
@@ -204,7 +245,7 @@ def main():
       continue
 
     # 多视角图像路径
-    mv_rels = item.get("multi_view_images", [])
+    mv_rels = item.get("multi_view_images", item.get("multi_view", []))
     if not mv_rels:
       logger.warning(f"  [{i+1}] {scene_id}: no multi_view_images field")
       errors.append({"scene_id": scene_id, "error": "no multi_view_images"})
@@ -227,7 +268,7 @@ def main():
     # 可选：加载已知物体信息
     objects = None
     if not args.no_objects:
-      meta_rel = item.get("metadata_path", "")
+      meta_rel = item.get("metadata_path", item.get("metadata", ""))
       meta_path = benchmark_dir / meta_rel
       if meta_path.exists():
         with open(meta_path) as f:
