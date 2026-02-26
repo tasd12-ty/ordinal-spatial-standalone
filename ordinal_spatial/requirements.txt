@@ -1,0 +1,45 @@
+# ORDINAL-SPATIAL Benchmark Dependencies
+#
+# NOTE: This is a legacy file for pip users.
+# For better dependency management, use uv:
+#   uv sync              # Install core dependencies
+#   uv sync --extra dev  # Install with dev/test/ml/viz dependencies
+#
+# See pyproject.toml for the canonical dependency specification.
+
+# Core
+numpy>=1.21.0
+scipy>=1.7.0
+Pillow>=9.0.0
+
+# Schema & Validation
+jsonschema>=4.0.0
+pydantic>=2.0.0
+
+# Graph Analysis (for constraint consistency)
+networkx>=2.6.0
+
+# Deep Learning (for ordinal embedding)
+torch>=2.0.0
+
+# VLM API
+openai>=1.0.0
+httpx[socks]>=0.24.0
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Visualization
+matplotlib>=3.5.0
+
+# Optional: Token counting
+# tiktoken>=0.5.0
+# transformers>=4.30.0
+
+# Optional: Advanced visualization
+# seaborn>=0.12.0
+# plotly>=5.0.0
+
+# Optional: Blender Python API (installed via Blender)
+# bpy
