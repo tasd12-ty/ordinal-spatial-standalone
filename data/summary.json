@@ -1,0 +1,64 @@
+{
+  "config": {
+    "min_objects": 3,
+    "max_objects": 10,
+    "scenes_per_count": 10,
+    "tau": 0.1,
+    "seed": 42,
+    "width": 480,
+    "height": 320,
+    "samples": 64
+  },
+  "total_scenes": 80,
+  "total_images": 400,
+  "groups": {
+    "3_objects": {
+      "n_scenes": 10,
+      "n_objects": 3,
+      "n_qrr_per_scene": 0,
+      "n_trr_per_scene": 6
+    },
+    "4_objects": {
+      "n_scenes": 10,
+      "n_objects": 4,
+      "n_qrr_per_scene": 3,
+      "n_trr_per_scene": 24
+    },
+    "5_objects": {
+      "n_scenes": 10,
+      "n_objects": 5,
+      "n_qrr_per_scene": 15,
+      "n_trr_per_scene": 60
+    },
+    "6_objects": {
+      "n_scenes": 10,
+      "n_objects": 6,
+      "n_qrr_per_scene": 45,
+      "n_trr_per_scene": 120
+    },
+    "7_objects": {
+      "n_scenes": 10,
+      "n_objects": 7,
+      "n_qrr_per_scene": 105,
+      "n_trr_per_scene": 210
+    },
+    "8_objects": {
+      "n_scenes": 10,
+      "n_objects": 8,
+      "n_qrr_per_scene": 210,
+      "n_trr_per_scene": 336
+    },
+    "9_objects": {
+      "n_scenes": 10,
+      "n_objects": 9,
+      "n_qrr_per_scene": 378,
+      "n_trr_per_scene": 504
+    },
+    "10_objects": {
+      "n_scenes": 10,
+      "n_objects": 10,
+      "n_qrr_per_scene": 630,
+      "n_trr_per_scene": 720
+    }
+  }
+}

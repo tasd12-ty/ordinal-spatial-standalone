@@ -1,0 +1,381 @@
+{
+  "scene_id": "n03_007",
+  "n_objects": 3,
+  "tau": 0.1,
+  "objects": [
+    {
+      "id": "obj_0",
+      "shape": "cube",
+      "size": "large",
+      "material": "metal",
+      "color": "brown",
+      "3d_coords": [
+        2.5507,
+        0.4864,
+        0.7
+      ],
+      "rotation": 124.87
+    },
+    {
+      "id": "obj_1",
+      "shape": "sphere",
+      "size": "large",
+      "material": "rubber",
+      "color": "brown",
+      "3d_coords": [
+        1.6964,
+        -2.5036,
+        0.7
+      ],
+      "rotation": 175.2
+    },
+    {
+      "id": "obj_2",
+      "shape": "cylinder",
+      "size": "small",
+      "material": "rubber",
+      "color": "green",
+      "3d_coords": [
+        0.4304,
+        -0.1591,
+        0.35
+      ],
+      "rotation": 96.11
+    }
+  ],
+  "constraints": {
+    "qrr": [],
+    "trr": [
+      {
+        "target": "obj_0",
+        "ref1": "obj_1",
+        "ref2": "obj_2",
+        "hour": 12,
+        "quadrant": 1,
+        "angle_deg": 0.0
+      },
+      {
+        "target": "obj_0",
+        "ref1": "obj_2",
+        "ref2": "obj_1",
+        "hour": 12,
+        "quadrant": 1,
+        "angle_deg": 0.0
+      },
+      {
+        "target": "obj_1",
+        "ref1": "obj_0",
+        "ref2": "obj_2",
+        "hour": 12,
+        "quadrant": 1,
+        "angle_deg": 0.0
+      },
+      {
+        "target": "obj_1",
+        "ref1": "obj_2",
+        "ref2": "obj_0",
+        "hour": 12,
+        "quadrant": 1,
+        "angle_deg": 0.0
+      },
+      {
+        "target": "obj_2",
+        "ref1": "obj_0",
+        "ref2": "obj_1",
+        "hour": 12,
+        "quadrant": 1,
+        "angle_deg": 0.0
+      },
+      {
+        "target": "obj_2",
+        "ref1": "obj_1",
+        "ref2": "obj_0",
+        "hour": 12,
+        "quadrant": 1,
+        "angle_deg": 0.0
+      }
+    ]
+  },
+  "views": [
+    {
+      "view_id": "view_0",
+      "image_path": "view_0.png",
+      "camera": {
+        "azimuth": 45.0,
+        "elevation": 30.0,
+        "distance": 12.0,
+        "position": [
+          7.348469228349535,
+          7.348469228349534,
+          5.999999999999999
+        ]
+      },
+      "objects": [
+        {
+          "id": "obj_0",
+          "shape": "cube",
+          "size": "large",
+          "material": "metal",
+          "color": "brown",
+          "3d_coords": [
+            2.5507,
+            0.4864,
+            0.7
+          ],
+          "rotation": 124.87,
+          "pixel_coords": [
+            334,
+            183,
+            9.574251174926758
+          ]
+        },
+        {
+          "id": "obj_1",
+          "shape": "sphere",
+          "size": "large",
+          "material": "rubber",
+          "color": "brown",
+          "3d_coords": [
+            1.6964,
+            -2.5036,
+            0.7
+          ],
+          "rotation": 175.2,
+          "pixel_coords": [
+            173,
+            227,
+            8.294404029846191
+          ]
+        },
+        {
+          "id": "obj_2",
+          "shape": "cylinder",
+          "size": "small",
+          "material": "rubber",
+          "color": "green",
+          "3d_coords": [
+            0.4304,
+            -0.1591,
+            0.35
+          ],
+          "rotation": 96.11,
+          "pixel_coords": [
+            230,
+            172,
+            10.71551513671875
+          ]
+        }
+      ]
+    },
+    {
+      "view_id": "view_1",
+      "image_path": "view_1.png",
+      "camera": {
+        "azimuth": 135.0,
+        "elevation": 30.0,
+        "distance": 12.0,
+        "position": [
+          -7.348469228349534,
+          7.348469228349535,
+          5.999999999999999
+        ]
+      },
+      "objects": [
+        {
+          "id": "obj_0",
+          "shape": "cube",
+          "size": "large",
+          "material": "metal",
+          "color": "brown",
+          "3d_coords": [
+            2.5507,
+            0.4864,
+            0.7
+          ],
+          "rotation": 124.87,
+          "pixel_coords": [
+            162,
+            185,
+            9.7901611328125
+          ]
+        },
+        {
+          "id": "obj_1",
+          "shape": "sphere",
+          "size": "large",
+          "material": "rubber",
+          "color": "brown",
+          "3d_coords": [
+            1.6964,
+            -2.5036,
+            0.7
+          ],
+          "rotation": 175.2,
+          "pixel_coords": [
+            112,
+            121,
+            12.144304275512695
+          ]
+        },
+        {
+          "id": "obj_2",
+          "shape": "cylinder",
+          "size": "small",
+          "material": "rubber",
+          "color": "green",
+          "3d_coords": [
+            0.4304,
+            -0.1591,
+            0.35
+          ],
+          "rotation": 96.11,
+          "pixel_coords": [
+            221,
+            151,
+            11.658860206604004
+          ]
+        }
+      ]
+    },
+    {
+      "view_id": "view_2",
+      "image_path": "view_2.png",
+      "camera": {
+        "azimuth": 225.0,
+        "elevation": 30.0,
+        "distance": 12.0,
+        "position": [
+          -7.348469228349536,
+          -7.348469228349534,
+          5.999999999999999
+        ]
+      },
+      "objects": [
+        {
+          "id": "obj_0",
+          "shape": "cube",
+          "size": "large",
+          "material": "metal",
+          "color": "brown",
+          "3d_coords": [
+            2.5507,
+            0.4864,
+            0.7
+          ],
+          "rotation": 124.87,
+          "pixel_coords": [
+            153,
+            106,
+            12.914117813110352
+          ]
+        },
+        {
+          "id": "obj_1",
+          "shape": "sphere",
+          "size": "large",
+          "material": "rubber",
+          "color": "brown",
+          "3d_coords": [
+            1.6964,
+            -2.5036,
+            0.7
+          ],
+          "rotation": 175.2,
+          "pixel_coords": [
+            261,
+            83,
+            14.22196102142334
+          ]
+        },
+        {
+          "id": "obj_2",
+          "shape": "cylinder",
+          "size": "small",
+          "material": "rubber",
+          "color": "green",
+          "3d_coords": [
+            0.4304,
+            -0.1591,
+            0.35
+          ],
+          "rotation": 96.11,
+          "pixel_coords": [
+            232,
+            138,
+            12.185990333557129
+          ]
+        }
+      ]
+    },
+    {
+      "view_id": "view_3",
+      "image_path": "view_3.png",
+      "camera": {
+        "azimuth": 315.0,
+        "elevation": 30.0,
+        "distance": 12.0,
+        "position": [
+          7.348469228349533,
+          -7.348469228349536,
+          5.999999999999999
+        ]
+      },
+      "objects": [
+        {
+          "id": "obj_0",
+          "shape": "cube",
+          "size": "large",
+          "material": "metal",
+          "color": "brown",
+          "3d_coords": [
+            2.5507,
+            0.4864,
+            0.7
+          ],
+          "rotation": 124.87,
+          "pixel_coords": [
+            297,
+            95,
+            13.50983715057373
+          ]
+        },
+        {
+          "id": "obj_1",
+          "shape": "sphere",
+          "size": "large",
+          "material": "rubber",
+          "color": "brown",
+          "3d_coords": [
+            1.6964,
+            -2.5036,
+            0.7
+          ],
+          "rotation": 175.2,
+          "pixel_coords": [
+            380,
+            145,
+            11.155694007873535
+          ]
+        },
+        {
+          "id": "obj_2",
+          "shape": "cylinder",
+          "size": "small",
+          "material": "rubber",
+          "color": "green",
+          "3d_coords": [
+            0.4304,
+            -0.1591,
+            0.35
+          ],
+          "rotation": 96.11,
+          "pixel_coords": [
+            258,
+            143,
+            11.991137504577637
+          ]
+        }
+      ]
+    }
+  ]
+}

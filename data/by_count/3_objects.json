@@ -1,0 +1,122 @@
+[
+  {
+    "scene_id": "n03_000",
+    "n_objects": 3,
+    "single_view": "images/single_view/n03_000.png",
+    "multi_view": [
+      "images/multi_view/n03_000/view_0.png",
+      "images/multi_view/n03_000/view_1.png",
+      "images/multi_view/n03_000/view_2.png",
+      "images/multi_view/n03_000/view_3.png"
+    ],
+    "metadata": "metadata/n03_000.json"
+  },
+  {
+    "scene_id": "n03_001",
+    "n_objects": 3,
+    "single_view": "images/single_view/n03_001.png",
+    "multi_view": [
+      "images/multi_view/n03_001/view_0.png",
+      "images/multi_view/n03_001/view_1.png",
+      "images/multi_view/n03_001/view_2.png",
+      "images/multi_view/n03_001/view_3.png"
+    ],
+    "metadata": "metadata/n03_001.json"
+  },
+  {
+    "scene_id": "n03_002",
+    "n_objects": 3,
+    "single_view": "images/single_view/n03_002.png",
+    "multi_view": [
+      "images/multi_view/n03_002/view_0.png",
+      "images/multi_view/n03_002/view_1.png",
+      "images/multi_view/n03_002/view_2.png",
+      "images/multi_view/n03_002/view_3.png"
+    ],
+    "metadata": "metadata/n03_002.json"
+  },
+  {
+    "scene_id": "n03_003",
+    "n_objects": 3,
+    "single_view": "images/single_view/n03_003.png",
+    "multi_view": [
+      "images/multi_view/n03_003/view_0.png",
+      "images/multi_view/n03_003/view_1.png",
+      "images/multi_view/n03_003/view_2.png",
+      "images/multi_view/n03_003/view_3.png"
+    ],
+    "metadata": "metadata/n03_003.json"
+  },
+  {
+    "scene_id": "n03_004",
+    "n_objects": 3,
+    "single_view": "images/single_view/n03_004.png",
+    "multi_view": [
+      "images/multi_view/n03_004/view_0.png",
+      "images/multi_view/n03_004/view_1.png",
+      "images/multi_view/n03_004/view_2.png",
+      "images/multi_view/n03_004/view_3.png"
+    ],
+    "metadata": "metadata/n03_004.json"
+  },
+  {
+    "scene_id": "n03_005",
+    "n_objects": 3,
+    "single_view": "images/single_view/n03_005.png",
+    "multi_view": [
+      "images/multi_view/n03_005/view_0.png",
+      "images/multi_view/n03_005/view_1.png",
+      "images/multi_view/n03_005/view_2.png",
+      "images/multi_view/n03_005/view_3.png"
+    ],
+    "metadata": "metadata/n03_005.json"
+  },
+  {
+    "scene_id": "n03_006",
+    "n_objects": 3,
+    "single_view": "images/single_view/n03_006.png",
+    "multi_view": [
+      "images/multi_view/n03_006/view_0.png",
+      "images/multi_view/n03_006/view_1.png",
+      "images/multi_view/n03_006/view_2.png",
+      "images/multi_view/n03_006/view_3.png"
+    ],
+    "metadata": "metadata/n03_006.json"
+  },
+  {
+    "scene_id": "n03_007",
+    "n_objects": 3,
+    "single_view": "images/single_view/n03_007.png",
+    "multi_view": [
+      "images/multi_view/n03_007/view_0.png",
+      "images/multi_view/n03_007/view_1.png",
+      "images/multi_view/n03_007/view_2.png",
+      "images/multi_view/n03_007/view_3.png"
+    ],
+    "metadata": "metadata/n03_007.json"
+  },
+  {
+    "scene_id": "n03_008",
+    "n_objects": 3,
+    "single_view": "images/single_view/n03_008.png",
+    "multi_view": [
+      "images/multi_view/n03_008/view_0.png",
+      "images/multi_view/n03_008/view_1.png",
+      "images/multi_view/n03_008/view_2.png",
+      "images/multi_view/n03_008/view_3.png"
+    ],
+    "metadata": "metadata/n03_008.json"
+  },
+  {
+    "scene_id": "n03_009",
+    "n_objects": 3,
+    "single_view": "images/single_view/n03_009.png",
+    "multi_view": [
+      "images/multi_view/n03_009/view_0.png",
+      "images/multi_view/n03_009/view_1.png",
+      "images/multi_view/n03_009/view_2.png",
+      "images/multi_view/n03_009/view_3.png"
+    ],
+    "metadata": "metadata/n03_009.json"
+  }
+]

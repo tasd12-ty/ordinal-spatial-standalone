@@ -3,5 +3,4 @@ __pycache__/
 .venv/
 .pytest_cache/
 results/
-data/
 .DS_Store
